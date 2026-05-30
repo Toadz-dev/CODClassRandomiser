@@ -1,0 +1,81 @@
+Up do date as of 14/05/26:
+Guns
+M15,Assault Rifle,1
+AK74,Assault Rifle,4
+RK-9,Submachine Gun,7
+M8A1,Marksman Rifle,10
+Shadow SK,Sniper Rifle,13
+Velox 5.7,Pistol,13
+MXR-17,Assault Rifle,16
+Razor 9mm,Submachine Gun,19
+Echo 12,Shotgun,22
+Warden 308,Marksman Rifle,25
+A.R.C. M1,Launcher,25
+X9 Maverick,Assault Rifle,28
+XM325,Light Machine Gun,31
+Dravec 45,Submachine Gun,34
+Coda 9,Pistol,34
+DS20 Mirage,Assault Rifle,37
+Akita,Shotgun,40
+XR-3 Ion,Sniper Rifle,43
+Carbon 57,Submachine Gun,46
+M34 Novaline,Marksman Rifle,49
+Flatline MK.II,Melee,49
+Peacekeeper MK1,Assault Rifle,52
+MPC-25,Submachine Gun,55
+MK35 ISR,Assault Rifle,1
+Voyak KT-3,Assault Rifle,1
+EGRT-17,Assault Rifle,1
+Maddox RFB,Assault Rifle,1
+VST,Submachine Gun,1
+REV-46,Submachine Gun,1
+Strumwolf 45,Submachine Gun,1
+Kogot-7,Submachine Gun,1
+Ryden 45K,Submachine Gun,1
+SG-12,Shotgun,1
+M10 Breacher,Shotgun,1
+Sokol 545,Light Machine Gun,1
+MK.78,Light Machine Gun,1
+Swordfish A1,Marksman Rifle,1
+Strider 300,Sniper Rifle,1
+Hawker HX,Sniper Rifle,1
+VS Recon,Sniper Rifle,1
+1911,Pistol,1
+Jager 45,Pistol,1
+Aarow 109,Launcher,1
+Siren,Special,1
+GDL Havoc,Special,1
+NX Ravager,Special,1
+Streaks
+Hellstorm,9
+RC-XD,5
+UAV,11
+DAWG,1
+Gravemaker,17
+Counter UAV,20
+Sentry Turret,21
+Watchdog Helo,23
+Care Package,26
+HKDS,30
+Napalm Strike,33
+Legion,36
+Hand Cannon,42
+LDBR,38
+EMP,44
+HARP,47
+VTOL Warship,48
+Interceptors,51
+Rhino,54
+Scout Pulse,1
+Combat Bow,1
+SAM Turret,1
+Skewer,1
+Deadeye Drone,1
+Archangel Launcher,1
+Lockshot,1
+Death Machine,1
+Strategic Bomber,1
+Grim Reaper,1
+War Machine,1
+Ion Core,1
+Dreadnought,1

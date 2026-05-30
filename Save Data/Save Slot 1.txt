@@ -1,0 +1,5 @@
+GameSpeed = 1
+Restriction_Example1 = false
+Players:
+Ben = 55
+Marsh = 55
